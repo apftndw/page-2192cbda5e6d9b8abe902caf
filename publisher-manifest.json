@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "ca37b6c911960e567b34d36f",
+  "owner": "apftndw",
+  "repo": "page-2192cbda5e6d9b8abe902caf",
+  "title": "狗子",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "2192cbda5e6d9b8abe902caf",
+      "a": "狗子",
+      "b": "稳定全球clash加速器",
+      "entity": "狗子",
+      "brand": "狗子",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "a1848bba47cc734f58878f46f4d1160834dae9da8f1c69a4f276e3b9fdb02838",
+      "content": {
+        "primary_entity": "狗子",
+        "keyword1": "狗子",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选择客户端：Windows、macOS、Android、iOS 与路由器各有对应版本。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "选择合适套餐，按客户端文档导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "开始配置狗子",
+          "AI_DESCRIPTION": "，关注设备数量、月流量与线路类型。基础版适合轻度使用，旗舰版带 IPLC 专线游戏加速优化并支持 5 台设备，团队版提供 1000GB 流量与 20 台设备。按年付可节省两个月费用，先用短周期体验再续费更稳妥。",
+          "AI_FEATURES_INTRO": "从套餐选择、设备需求与订阅周期三个角度快速判断。",
+          "AI_FEATURES_TITLE": "选择要点",
+          "AI_FEATURE_TEXT_1": "基础版 100GB/月支持 3 台设备，旗舰版 300GB/月支持 5 台，团队版 1000GB/月支持 20 台。",
+          "AI_FEATURE_TEXT_2": "手机、电脑、平板可各装一个客户端，超出在线设备数时旧设备会自动让位或需手动移除。",
+          "AI_FEATURE_TEXT_3": "月付灵活，年付基础版 ¥150、旗舰版 ¥350、团队版 ¥850，长期使用年付更划算。",
+          "AI_FEATURE_TITLE_1": "按流量选套餐",
+          "AI_FEATURE_TITLE_2": "设备数量限制",
+          "AI_FEATURE_TITLE_3": "订阅周期建议",
+          "AI_GUIDE_INTRO": "从挑选服务到完成订阅，三步即可开始使用狗子。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "狗子提供多档订阅方案，覆盖个人到团队不同需求。按设备数量、月流量与线路偏好挑选，再参照对应客户端文档导入订阅即可。",
+          "AI_HERO_SUBTITLE": "多设备订阅，按需选择套餐",
+          "AI_HIGHLIGHT_1": "基础版 ¥15/月，含 100GB 流量",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 专线游戏加速",
+          "AI_HIGHLIGHT_3": "团队版支持 20 台设备同时在线",
+          "AI_PLANS_INTRO": "三档套餐按月流量与设备数区分，旗舰版为推荐方案，团队版面向多设备场景。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据使用人数与月流量需求选择基础版、旗舰版或团队版。",
+          "AI_STEP_TEXT_2": "查看各套餐支持的设备数量与线路类型，确认满足当前设备与用途。",
+          "AI_STEP_TEXT_3": "在对应客户端文档中导入订阅链接，按说明完成配置后即可连接使用。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "狗子订阅方案",
+          "AI_FAQ_ANSWER_1": "狗子提供基础版、旗舰版和团队版三档。基础版每月 100GB 流量、3 台设备；旗舰版每月 300GB、5 台设备；团队版每月 1000GB、20 台设备。按年付分别约 ¥150、¥350、¥850。",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台。同一时间超出数量可能导致连接不稳定，增加设备可升级到更高档套餐。",
+          "AI_FAQ_ANSWER_3": "年付比月付更划算，例如基础版月付 ¥15，年付约 ¥150；旗舰版月付 ¥35，年付约 ¥350；团队版月付 ¥85，年付约 ¥850。长期使用选年付可以降低月均成本。",
+          "AI_FAQ_ANSWER_4": "按顺序操作：先根据设备数量和流量需求选择套餐，再查看对应客户端的适配要求，最后按客户端文档导入订阅信息完成配置。客户端版本不同，导入方式略有差异。",
+          "AI_FAQ_ANSWER_5": "旗舰版包含 IPLC 专线节点，对游戏延迟和流媒体体验有优化；团队版提供 VIP 高带宽节点和定制路由。如果对延迟敏感或需要多设备共用，选旗舰版或团队版更合适。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与套餐周期。",
+          "AI_FAQ_QUESTION_1": "狗子有哪些套餐可选？",
+          "AI_FAQ_QUESTION_2": "不同套餐支持几台设备同时在线？",
+          "AI_FAQ_QUESTION_3": "月付和年付价格有什么区别？",
+          "AI_FAQ_QUESTION_4": "怎么导入订阅到客户端？",
+          "AI_FAQ_QUESTION_5": "旗舰版和团队版适合什么场景？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "zbnsdz.cn",
+    "host": "zbnsdz.cn"
+  },
+  "file_hashes": {
+    "index.html": "f15063c858f913d81226c2272ede97da0d0fb047c28ca520f90c92ac9551a27c",
+    "sitemap.xml": "34f1588aaf9f3bc3572557cc4470196c51b01e24483e1a69c5e36ca843c8637a",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "df826479a2b191f603c50090978786da88fe0f24c8cf8ba12fcb96c96f994244",
+    "robots.txt": "1d27d0438748b86f13e27e21706ee4ff7db2de451b6ec7cf4f6b7d37c91aaa91",
+    "9461f7761e3b772c0b94b03bea5db8c1.txt": "7325040902e4803f23719d0df8a27d3c7bf46c8991b42bc149d4250832f3b6aa"
+  },
+  "revision": "519f600b9110b7a13e4db770f1ce3dbb8c3467a056627107a90ff7424c95fe57"
+}
